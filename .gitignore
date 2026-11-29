@@ -1,0 +1,28 @@
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Uploaded files and generated data
+uploads/
+*.faiss
+*.keras
+
+# Build files
+dist/
+build/
+
+# System files
+.DS_Store
+Thumbs.db
+backend/edusaathi.db

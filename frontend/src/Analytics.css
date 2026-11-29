@@ -1,0 +1,268 @@
+
+.analytics-page {
+  width: 100%;
+  padding: 8px 4px 30px;
+  color: #e5e7eb;
+}
+
+.analytics-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.analytics-header h2 {
+  color: #f8fafc;
+  font-size: 27px;
+  font-weight: 750;
+  margin: 0 0 7px;
+}
+
+.analytics-header p {
+  color: #94a3b8;
+  font-size: 14px;
+  margin: 0;
+}
+
+.analytics-refresh {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  color: #e2e8f0;
+  border-radius: 11px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.analytics-refresh:hover {
+  background: #334155;
+  transform: translateY(-2px);
+}
+
+.analytics-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.analytics-stat {
+  background: #111827;
+  border: 1px solid #263247;
+  border-radius: 16px;
+  padding: 20px;
+  min-width: 0;
+}
+
+.analytics-stat-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  margin-bottom: 17px;
+}
+
+.analytics-stat-icon.purple {
+  color: #a5b4fc;
+  background: #6366f133;
+}
+
+.analytics-stat-icon.green {
+  color: #6ee7b7;
+  background: #10b98122;
+}
+
+.analytics-stat-icon.yellow {
+  color: #fcd34d;
+  background: #f59e0b22;
+}
+
+.analytics-stat-icon.blue {
+  color: #7dd3fc;
+  background: #0ea5e922;
+}
+
+.analytics-stat span {
+  display: block;
+  color: #94a3b8;
+  font-size: 13px;
+  margin-bottom: 9px;
+}
+
+.analytics-stat strong {
+  display: block;
+  color: #f8fafc;
+  font-size: 29px;
+  font-weight: 750;
+}
+
+.analytics-stat small {
+  display: block;
+  color: #64748b;
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.analytics-card {
+  background: #111827;
+  border: 1px solid #263247;
+  border-radius: 17px;
+  padding: 21px;
+  min-width: 0;
+}
+
+.analytics-wide {
+  grid-column: span 2;
+}
+
+.analytics-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  color: #818cf8;
+  margin-bottom: 16px;
+}
+
+.analytics-card-heading h3 {
+  color: #f8fafc;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.analytics-card-heading p {
+  color: #94a3b8;
+  font-size: 12px;
+  margin: 0;
+}
+
+.analytics-chart {
+  width: 100%;
+  height: 260px;
+  min-width: 0;
+}
+
+.analytics-legend {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.analytics-legend span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.analytics-legend i {
+  width: 9px;
+  height: 9px;
+  display: inline-block;
+  border-radius: 50%;
+}
+
+.legend-green {
+  background: #34d399;
+}
+
+.legend-purple {
+  background: #818cf8;
+}
+
+.analytics-empty {
+  height: 260px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.analytics-loading {
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #94a3b8;
+  gap: 12px;
+}
+
+.analytics-spin {
+  animation: analytics-rotate 1s linear infinite;
+  color: #818cf8;
+}
+
+@keyframes analytics-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.analytics-error {
+  background: #7f1d1d33;
+  border: 1px solid #991b1b;
+  color: #fca5a5;
+  padding: 13px 16px;
+  border-radius: 11px;
+  margin-bottom: 18px;
+}
+
+@media (max-width: 1000px) {
+  .analytics-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 650px) {
+  .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .analytics-wide {
+    grid-column: span 1;
+  }
+
+  .analytics-stats {
+    gap: 10px;
+  }
+
+  .analytics-stat {
+    padding: 14px;
+  }
+
+  .analytics-stat strong {
+    font-size: 24px;
+  }
+
+  .analytics-card {
+    padding: 15px;
+  }
+
+  .analytics-header h2 {
+    font-size: 23px;
+  }
+
+  .analytics-chart {
+    height: 230px;
+  }
+}
