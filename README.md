@@ -139,10 +139,10 @@ npm run dev
 
 ## 👨‍💻 Developer
 
-**Aniket Kumar**
+**Ankit Patel**
 
 - Branch: Computer Science and Engineering (Artificial Intelligence)
-- GitHub: [aniketrao1169-lab](https://github.com/aniketrao1169-lab)
+- GitHub: [Ankitpatel-2005](https://github.com/Ankitpatel-2005)
 
 ## 📜 License
 
